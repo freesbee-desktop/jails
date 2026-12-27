@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#1B3552"/>
+  <!-- Outer cell frame -->
+  <rect x="13" y="12" width="38" height="40" rx="6" fill="#14283D" stroke="#EEF1F4" stroke-width="3"/>
+  <!-- Vertical jail bars -->
+  <line x1="25.5" y1="13" x2="25.5" y2="51" stroke="#EEF1F4" stroke-width="3"/>
+  <line x1="38.5" y1="13" x2="38.5" y2="51" stroke="#EEF1F4" stroke-width="3"/>
+  <!-- Golden lock crossbar / active core -->
+  <rect x="20" y="27" width="24" height="10" rx="3" fill="#F5B700"/>
+  <circle cx="32" cy="32" r="2.2" fill="#14283D"/>
+</svg>

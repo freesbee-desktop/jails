@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Jails
+Name[pt_BR]=Jails
+Comment=Inspect FreeBSD jails, networks, datasets, and processes
+Comment[pt_BR]=Inspecione jails do FreeBSD, redes, datasets e processos
+Exec=freesbee-jails
+Icon=freesbee-jails
+Terminal=false
+Categories=System;Utility;
+Keywords=jail;container;vnet;bastille;sandbox;freebsd;
+StartupNotify=true
